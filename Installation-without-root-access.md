@@ -1,5 +1,3 @@
-# Installation without root access
-
 When using Linux systems, the user account does not typically have root privileges to install to system-wide directories such as `/usr/local`. You may be able to simply use `sudo make install` or `sudo birch install` to install to these directories. Alternatively, to install into your home directory, add the following lines to your `.profile` file:
 
     export BIRCH_PREFIX=$HOME
