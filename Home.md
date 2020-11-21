@@ -10,7 +10,7 @@ This Wiki provides some miscellaneous articles on certain topics, such as Birch 
 * [Cirrus CI](https://cirrus-ci.com/github/lawmurray/Birch) test results for FreeBSD.
 * [CodeCov](https://codecov.io/gh/lawmurray/Birch) test coverage results.
 * [Open Build Service](https://build.opensuse.org/project/show/home:lawmurray:birch) for Linux packaging.
-* [Homebrew repo](https://github.com/lawmurray/homebrew-birch) for Mac packaging.
+* [Homebrew tap](https://github.com/lawmurray/homebrew-birch) for Mac packaging.
 * [VSCode plugin](https://github.com/lawmurray/vscode-birch)
 * [Eclipse plugin](https://github.com/lawmurray/Birch/wiki/Eclipse-for-Birch)
 * [LibBi](https://libbi.org) the predecessor to Birch.
