@@ -1,6 +1,6 @@
 Birch is a probabilistic programming language featuring automatic marginalization, automatic conditioning, automatic differentiation, and inference algorithms based on Sequential Monte Carlo (SMC). The Birch language transpiles to C++.
 
-This Wiki provides some miscellaneous articles on certain topics, such as Birch plugins for IDEs.
+This Wiki provides some miscellaneous articles on certain topics, such as Birch plugins for IDEs, as well as links to various developer resources.
 
 ## Links to other resources
 
