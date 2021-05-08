@@ -9,6 +9,7 @@ This Wiki provides some miscellaneous articles on certain topics, such as Birch 
 * [CircleCI](https://app.circleci.com/pipelines/github/lawmurray/Birch) test results for Linux and Mac.
 * [Cirrus CI](https://cirrus-ci.com/github/lawmurray/Birch) test results for FreeBSD.
 * [CodeCov](https://codecov.io/gh/lawmurray/Birch) test coverage results.
+* [Dashboard](https://charts.mongodb.com/charts-birch-mptvz/public/dashboards/5fc1ecfd-0dab-4dad-8140-7243052e6e25) for examples and benchmarks.
 * [Open Build Service](https://build.opensuse.org/project/show/home:lawmurray:birch) for Linux packaging.
 * [Homebrew tap](https://github.com/lawmurray/homebrew-birch) for Mac packaging.
 * [VSCode plugin](https://github.com/lawmurray/vscode-birch)
